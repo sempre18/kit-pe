@@ -3,65 +3,336 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#2b1d35">
-<title>Mini Kit para Manifestar Pessoa Específica</title>
+<meta name="theme-color" content="#26142e">
+<title>Mini kit para manifestar uma pessoa específica</title>
+<meta name="description" content="Mini kit com 4 aulas, 4 subliminais e um desafio de 15 dias para quem quer manifestar uma pessoa específica. De R$ 59,99 por R$ 25,00, pagamento único.">
+<meta property="og:title" content="Mini kit para manifestar uma pessoa específica">
+<meta property="og:description" content="4 aulas, 4 subliminais e um desafio de 15 dias. De R$ 59,99 por R$ 25,00.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#735196;--panel:#35243f;--pink:#f3c9ec;--lav:#d9b8f1;--text:#fff8ff;--muted:#e5d8e9}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at 50% 0%,#56365f 0,#21172b 48rem);color:var(--text);line-height:1.6}
-main{width:min(900px,92%);margin:0 auto;padding:28px 0 60px}.hero,.section,.price{background:rgba(53,36,63,.88);border:1px solid rgba(243,201,236,.18);border-radius:24px;padding:clamp(22px,5vw,48px);margin:18px 0;box-shadow:0 18px 50px #100b1666}
-.eyebrow{text-transform:uppercase;letter-spacing:.18em;color:var(--pink);font-size:.78rem;font-weight:700;text-align:center}
-h1{font-size:clamp(2rem,7vw,4rem);line-height:1.08;text-align:center;margin:14px 0;color:var(--pink)}
-h2{text-align:center;color:var(--lav);font-size:clamp(1.45rem,4vw,2rem);margin:0 0 18px}
-.lead{text-align:center;font-size:1.12rem;max-width:650px;margin:0 auto;color:var(--muted)}
-.sparkle{text-align:center;font-size:2rem;margin:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-.item{background:#281c32;border:1px solid #765982;border-radius:18px;padding:20px}
-.num{font-size:.8rem;color:var(--pink);letter-spacing:.12em;font-weight:bold}.item h3{margin:7px 0;color:#fff}.item p{margin:0;color:var(--muted);font-size:.96rem}
-.price{text-align:center;background:linear-gradient(145deg,#493052,#30213b)}
-.amount{font-size:clamp(2.8rem,9vw,4.5rem);font-weight:800;color:var(--pink);line-height:1.1;margin:12px}
-.note{color:var(--muted);font-size:.9rem}
-.cta{display:inline-block;background:var(--pink);color:#2b1d35;text-decoration:none;font-weight:800;padding:15px 26px;border-radius:999px;margin:15px auto 5px}
-.cta:hover{filter:brightness(1.06)}.center{text-align:center}
-.faq{border-top:1px solid #765982;padding:14px 0}.faq strong{color:var(--pink)}
-footer{text-align:center;color:#cbb9d1;font-size:.8rem;padding:20px}
+:root{
+  --ink:#26142e;
+  --band:#321b3b;
+  --gold:#ffe1a4;
+  --coral:#ff7c90;
+  --text:#f1e4ec;
+  --muted:#c7b0c4;
+  --line:rgba(255,225,164,.22);
+  --serif:"Bodoni Moda","Bodoni 72",Didot,Georgia,serif;
+  --sans:"Jost","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --t0:1.0625rem;
+  --t1:1.33rem;
+  --t2:1.66rem;
+  --t3:2.075rem;
+  --t4:2.6rem;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--ink);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--text);font:400 var(--t0)/1.6 var(--sans)}
+.wrap{width:min(100% - 3rem,42rem);margin-inline:auto}
+p{margin:0 0 1rem;max-width:36rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* topo */
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:1.25rem}
+.handle{font-size:.95rem;color:var(--muted);text-decoration:none}
+.handle:hover{color:var(--gold)}
+
+/* titulos */
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--gold);margin:0;text-wrap:balance;letter-spacing:-.012em}
+h1{font-size:clamp(2.4rem,10.5vw,4rem);line-height:1.06}
+h2{font-size:clamp(var(--t2),7vw,var(--t4));line-height:1.12;margin-bottom:1.25rem}
+h3{font-size:var(--t2);line-height:1.15;margin-bottom:.4rem}
+
+section{padding-block:clamp(3rem,10vw,5.5rem)}
+.band{background:var(--band)}
+
+/* hero */
+.hero{padding-top:1.5rem}
+.sky{display:block;width:min(15rem,64%);height:auto;margin:0 0 1.5rem auto}
+.lead{font-size:var(--t1);line-height:1.5;margin-top:1.5rem;color:var(--text)}
+
+/* preco e botao */
+.price{margin-top:2rem}
+.was{margin:0;color:var(--muted)}
+.was s{text-decoration-thickness:1px}
+.now{font-family:var(--serif);font-weight:600;font-size:clamp(3.6rem,17vw,5.4rem);line-height:1;color:var(--coral);margin:.15rem 0 .5rem}
+.now .cur{font-family:var(--sans);font-weight:500;font-size:.34em;margin-right:.3em;letter-spacing:0}
+.terms{font-size:.95rem;color:var(--muted);margin-bottom:1.25rem}
+.btn{display:block;text-align:center;background:var(--coral);color:var(--ink);font:500 var(--t1)/1.2 var(--sans);padding:1.1rem 1.5rem;border-radius:4px;text-decoration:none;min-height:3.5rem}
+.btn:hover{background:#ff95a5}
+.after{font-size:.92rem;color:var(--muted);margin:.9rem 0 0}
+
+/* lista "para voce" */
+.checks{list-style:none;margin:1.5rem 0 0;padding:0}
+.checks li{position:relative;padding:1rem 0 1rem 2.25rem;border-top:1px solid var(--line)}
+.checks li:last-child{border-bottom:1px solid var(--line)}
+.checks li::before{content:"";position:absolute;left:0;top:1.4rem;width:.95rem;height:.95rem;background:var(--coral);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
+
+/* caminho em 3 etapas (sequencia real) */
+.steps{list-style:none;margin:1.75rem 0 0;padding:0;counter-reset:etapa}
+.steps li{display:grid;grid-template-columns:3.4rem 1fr;padding:1.4rem 0;border-top:1px solid var(--line);counter-increment:etapa}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(etapa);font-family:var(--serif);font-size:var(--t4);line-height:1;color:var(--coral)}
+.steps h3{font-size:var(--t1);margin-bottom:.3rem}
+.steps p{margin:0}
+
+/* conteudo do kit */
+.item{padding:1.5rem 0;border-top:1px solid var(--line)}
+.item:last-child{border-bottom:1px solid var(--line)}
+.item p{margin:0}
+
+/* relatos */
+.relatos{margin-top:2rem;display:grid;gap:2rem}
+.relatos figure{margin:0}
+.relatos blockquote{margin:0;border-left:2px solid var(--coral);padding-left:1rem}
+.relatos blockquote p{margin:0}
+.relatos .destaque blockquote p{font-family:var(--serif);font-style:italic;font-size:var(--t2);line-height:1.3;color:var(--gold)}
+.relatos figcaption{margin:.6rem 0 0 1rem;font-size:.9rem;color:var(--muted)}
+.nota{font-size:.95rem;color:var(--muted);margin:2rem 0 0}
+
+/* quem criou */
+.sobre p{max-width:34rem}
+.assina{margin-top:1.5rem;color:var(--muted)}
+
+/* duvidas */
+.faq{margin-top:1.5rem}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;padding:1.1rem 0;font-weight:500;font-size:1.12rem;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--coral);font-size:1.6rem;line-height:1;flex:none}
+details[open] summary::after{content:"\2212"}
+details p{margin:0 0 1.25rem}
+
+/* rodape */
+footer{padding-block:2.5rem 3.5rem;border-top:1px solid var(--line)}
+footer p{font-size:.92rem;color:var(--muted);max-width:38rem}
+
+@media (min-width:40rem){
+  .btn{display:inline-block;min-width:24rem}
+}
 </style>
 </head>
 <body>
-<main>
-<section class="hero">
-  <div class="eyebrow">Um novo começo na sua jornada</div>
-  <div class="sparkle">✧ ☾ ✧</div>
-  <h1>Mini Kit para Manifestar Pessoa Específica</h1>
-  <p class="lead">Quer aprender sobre manifestação, mas não sabe por onde começar? Reunimos conteúdos e práticas para você dar seus primeiros passos, mesmo começando do zero.</p>
-</section>
 
-<section class="section">
-  <h2>O que você vai encontrar no kit?</h2>
-  <div class="grid">
-    <article class="item"><div class="num">01 — DESAFIO</div><h3>Desafio exclusivo</h3><p>Uma sequência de atividades para acompanhar sua jornada e colocar o aprendizado em prática.</p></article>
-    <article class="item"><div class="num">02 — ÁUDIO</div><h3>Subliminal</h3><p>Um áudio complementar para incluir na sua rotina de práticas.</p></article>
-    <article class="item"><div class="num">03 — APRENDIZADO</div><h3>Aulas exclusivas</h3><p>Aprenda os fundamentos e entenda como começar sua jornada do zero.</p></article>
-    <article class="item"><div class="num">04 — CONTEÚDO</div><h3>10 conteúdos especiais</h3><p>Materiais exclusivos para aprofundar seus conhecimentos e explorar diferentes práticas.</p></article>
+<!-- formas reutilizaveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="star" viewBox="0 0 24 24"><path d="M12 0l2.2 9.8L24 12l-9.8 2.2L12 24l-2.2-9.8L0 12l9.8-2.2z"/></symbol>
+  </defs>
+</svg>
+
+<header class="top wrap">
+  <a class="handle" href="https://www.tiktok.com/@mariaclara_nunes_lds" rel="noopener">@mariaclara_nunes_lds</a>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <svg class="sky" viewBox="0 0 240 140" aria-hidden="true" focusable="false">
+      <defs>
+        <mask id="lua" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="140">
+          <rect width="240" height="140" fill="#fff"/>
+          <circle cx="184" cy="54" r="52" fill="#000"/>
+        </mask>
+      </defs>
+      <circle cx="158" cy="72" r="58" fill="#ffe1a4" mask="url(#lua)"/>
+      <g fill="#ffe1a4">
+        <use href="#star" x="26" y="26" width="20" height="20"/>
+        <use href="#star" x="72" y="96" width="12" height="12"/>
+        <use href="#star" x="98" y="14" width="10" height="10"/>
+        <use href="#star" x="204" y="112" width="14" height="14"/>
+        <use href="#star" x="12" y="82" width="8" height="8"/>
+      </g>
+    </svg>
+
+    <h1>Volte para o seu centro antes de manifestar a pessoa que você quer.</h1>
+    <p class="lead">Um mini kit para quem sente ansiedade, tenta há muito tempo e quer parar de sofrer enquanto espera.</p>
+
+    <div class="price">
+      <p class="was">De <s>R$&nbsp;59,99</s> por</p>
+      <p class="now"><span class="cur">R$</span>25,00</p>
+      <p class="terms">Pagamento único.</p>
+      <a class="btn" href="https://pay.kiwify.com.br/GyCOOjR" rel="noopener">Quero o mini kit por R$&nbsp;25,00</a>
+      <p class="after">O acesso chega no e-mail que você informar na compra.</p>
+    </div>
   </div>
 </section>
 
-<section class="price" id="compra">
-  <div class="eyebrow">Seu acesso ao mini kit</div>
-  <h2>Tudo isso por apenas</h2>
-  <div class="amount">R$ 25,00</div>
-  <p class="note">Pagamento único.</p>
-  <!-- Substitua o # pelo link do seu checkout (Kiwify, Hotmart, Pix etc.). -->
-  <a class="cta" href="https://pay.kiwify.com.br/GyCOOjR" onclick="return true;">QUERO MEU MINI KIT</a>
-  <p class="note">Após inserir seu link de pagamento, este botão levará a pessoa diretamente ao checkout.</p>
+<section class="band" aria-labelledby="para-quem">
+  <div class="wrap">
+    <h2 id="para-quem">Este kit é para você se&hellip;</h2>
+    <ul class="checks">
+      <li>você sente ansiedade para manifestar</li>
+      <li>você tem muitas crenças limitantes</li>
+      <li>você já tenta manifestar há muito tempo</li>
+      <li>você ainda não sabe se colocar no pedestal</li>
+      <li>você quer muito essa pessoa</li>
+    </ul>
+  </div>
 </section>
 
-<section class="section">
-  <h2>Perguntas frequentes</h2>
-  <div class="faq"><strong>Preciso já conhecer a Lei da Suposição?</strong><br>Não. O mini kit foi pensado para quem quer começar do zero.</div>
-  <div class="faq"><strong>Quanto custa?</strong><br>O valor é R$ 25,00, em pagamento único.</div>
-  <div class="faq"><strong>O kit garante que uma pessoa específica vai voltar ou agir de determinada maneira?</strong><br>Não. O material oferece conteúdos de aprendizado e práticas pessoais; não garante nem controla os sentimentos ou as decisões de outra pessoa.</div>
+<section aria-labelledby="caminho">
+  <div class="wrap">
+    <h2 id="caminho">Primeiro você. Depois a manifestação.</h2>
+    <p>Antes de manifestar alguém, você precisa de base e de maturidade. Isso começa olhando para dentro e desfazendo os padrões que limitam a sua vida, inclusive os que giram em torno dessa pessoa.</p>
+    <ol class="steps">
+      <li>
+        <div>
+          <h3>Base e maturidade</h3>
+          <p>Você olha para dentro e começa a se conhecer. Os padrões que te prendem perdem força.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Autoestima</h3>
+          <p>É como abrir os olhos: você passa a enxergar a pessoa e os seus próprios padrões de outra forma, se prioriza e para de sofrer por ela.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Manifestação</h3>
+          <p>Com o seu centro recuperado, você aprende a lidar com a manifestação e a praticá-la com mais clareza sobre o próximo passo.</p>
+        </div>
+      </li>
+    </ol>
+    <p style="margin-top:1.5rem">Muitas clientes me contam que só perceberam depois que não estavam no próprio centro.</p>
+  </div>
 </section>
-<footer>Mini Kit para Manifestar Pessoa Específica</footer>
+
+<section class="band" aria-labelledby="kit">
+  <div class="wrap">
+    <h2 id="kit">O que vem no kit</h2>
+
+    <div class="itens">
+      <div class="item">
+        <h3>Aulas</h3>
+        <p>Quatro aulas longas, de 22, 18, 15 e 10 minutos.</p>
+      </div>
+      <div class="item">
+        <h3>Subliminais</h3>
+        <p>Quatro áudios: um com magia, de cerca de 4 minutos, dois de cerca de 3,5 minutos e um de cerca de 2,5 minutos.</p>
+      </div>
+      <div class="item">
+        <h3>Desafio de 15 dias</h3>
+        <p>Com videoaula e documentos.</p>
+      </div>
+    </div>
+
+    <div class="price">
+      <p class="was">De <s>R$&nbsp;59,99</s> por</p>
+      <p class="now"><span class="cur">R$</span>25,00</p>
+      <p class="terms">Pagamento único.</p>
+      <a class="btn" href="https://pay.kiwify.com.br/GyCOOjR" rel="noopener">Quero o mini kit por R$&nbsp;25,00</a>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="relatos">
+  <div class="wrap">
+    <h2 id="relatos">O que as clientes me contam</h2>
+
+    <div class="relatos">
+      <figure class="destaque">
+        <blockquote><p>eu nunca tinha conseguido manifestar sp, e finalmente consegui! ele começou curtindo meus storys e do nada mandou mensagem</p></blockquote>
+        <figcaption>Mensagem de cliente</figcaption>
+      </figure>
+      <figure>
+        <blockquote><p>foi assim, eu comecei com as afirmações e tals, aí passou um tempinho e ele começou a mandar mensagem, tipo vários dias. nas mensagens ele dizia q estava com saudade e tudo mais, amiga ele não para de me mandar msg sério</p></blockquote>
+        <figcaption>Mensagem de cliente</figcaption>
+      </figure>
+      <figure>
+        <blockquote><p>Ent amg eu gostei muitoo, eu n te falei mas a gnt ta quase voltando, ele tá totalmente diferente do q era antes, e pretendo fazer mais vezes a orientação kkkk vc me ajudou bastante</p></blockquote>
+        <figcaption>Mensagem de cliente</figcaption>
+      </figure>
+      <figure>
+        <blockquote><p>Ele já voltou amiga estamos juntos</p></blockquote>
+        <figcaption>Mensagem de cliente</figcaption>
+      </figure>
+    </div>
+
+    <p class="nota">Mensagens reais, compartilhadas com autorização. Cada pessoa e cada história são diferentes, e os relatos não garantem o mesmo resultado para você.</p>
+  </div>
+</section>
+
+<section class="band sobre" aria-labelledby="quem">
+  <div class="wrap">
+    <h2 id="quem">Quem criou o kit</h2>
+    <p>Aprendi muitas técnicas psicológicas, lei da suposição e espiritualidade. Fiz testes para entender por que cada técnica funcionava para cada pessoa, e assim manifestar a pessoa específica mais rápido e com menos esforço.</p>
+    <p>Por coisas da vida, acabei ajudando algumas pessoas com esse problema. Começou com amigos, depois com a família, até que decidi gravar um vídeo.</p>
+    <p>Eu falava coisas que as pessoas não estavam acostumadas a ouvir, com uma riqueza de detalhes que não víamos nas redes sociais. Desde então, cada vez mais gente me procura.</p>
+    <p class="assina">TikTok: <a href="https://www.tiktok.com/@mariaclara_nunes_lds" rel="noopener">@mariaclara_nunes_lds</a></p>
+  </div>
+</section>
+
+<section aria-labelledby="duvidas">
+  <div class="wrap">
+    <h2 id="duvidas">Dúvidas frequentes</h2>
+    <div class="faq">
+      <details>
+        <summary>Realmente dá certo?</summary>
+        <p>Muitas clientes me contam resultados, e você pode ler alguns acima. Mas cada pessoa e cada situação são diferentes. O kit trabalha o que está ao seu alcance: seus padrões, sua autoestima e a sua prática. Eu não consigo prometer o que outra pessoa vai sentir ou fazer.</p>
+      </details>
+      <details>
+        <summary>Funciona no meu caso?</summary>
+        <p>O kit foi pensado para várias situações, de quem tenta há muito tempo a quem sente ansiedade para manifestar. Como cada história é única, não dá para garantir um resultado específico.</p>
+      </details>
+      <details>
+        <summary>Funciona para quem não consegue assumir?</summary>
+        <p>O kit foi pensado para quem tem dificuldade nisso. As aulas e o desafio de 15 dias, com videoaula e documentos, te guiam passo a passo.</p>
+      </details>
+      <details>
+        <summary>Funciona para quem sente ansiedade?</summary>
+        <p>A ansiedade para manifestar é uma das situações para as quais o kit foi pensado. Ele não substitui acompanhamento profissional: se a ansiedade estiver pesando demais no seu dia a dia, procure ajuda de um psicólogo ou médico.</p>
+      </details>
+      <details>
+        <summary>Ele vai vir rápido?</summary>
+        <p>Não existe prazo garantido. Os relatos mostram tempos diferentes, e o que o kit busca é te dar mais clareza e menos esforço no caminho.</p>
+      </details>
+      <details>
+        <summary>Estou tentando fazer tempo e ele só me olha. Funciona nesse caso?</summary>
+        <p>Cada pessoa e cada relação são diferentes, e eu não consigo prever o comportamento de ninguém. O kit trabalha o seu lado: sua base, sua autoestima e a forma como você pratica a manifestação.</p>
+      </details>
+      <details>
+        <summary>Ele é muito orgulhoso. Funciona com ele?</summary>
+        <p>O kit foi pensado para diferentes tipos de situação e de personalidade, mas não dá para garantir como outra pessoa vai reagir. O que está nas suas mãos é o seu centro, e é nisso que o kit te ajuda.</p>
+      </details>
+      <details>
+        <summary>Como recebo o acesso?</summary>
+        <p>Você compra pelo botão desta página e o produto chega no e-mail que informar na hora do pagamento.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="final">
+  <div class="wrap">
+    <h2 id="final">Comece pelo seu centro.</h2>
+    <p>Aulas, subliminais e um desafio de 15 dias, tudo no mesmo kit.</p>
+    <div class="price">
+      <p class="was">De <s>R$&nbsp;59,99</s> por</p>
+      <p class="now"><span class="cur">R$</span>25,00</p>
+      <p class="terms">Pagamento único. O acesso chega no e-mail que você informar na compra.</p>
+      <a class="btn" href="https://pay.kiwify.com.br/GyCOOjR" rel="noopener">Quero o mini kit por R$&nbsp;25,00</a>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer>
+  <div class="wrap">
+    <p>O mini kit reúne conteúdos de estudo e prática pessoal. Ele não garante nem controla os sentimentos, as decisões ou o comportamento de outra pessoa, e não substitui acompanhamento psicológico.</p>
+    <p>TikTok: @mariaclara_nunes_lds</p>
+  </div>
+</footer>
+
 </body>
 </html>
